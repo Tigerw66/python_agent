@@ -1,0 +1,67 @@
+2026-06-03 21:59:54,458-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 21:59:54,458-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 你好
+2026-06-03 22:00:31,289-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 22:00:31,289-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 怎么选用一个适合小居室的好的扫地机器人
+2026-06-03 22:00:33,086-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:00:33,086-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '小居室扫地机器人选购指南'}
+2026-06-03 22:00:38,281-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:00:38,284-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-03 22:00:38,284-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 小居室扫地机器人选购应优先考虑体积小巧、转弯半径小的机型，便于在狭窄空间灵活移动；建议选择具备智能导航和避障功能的产品，以提升清洁效率；电池续航需满足单次覆盖全屋清洁；尘盒容量可适当减小，但应便于清理；噪音水平宜低，适合小空间使用；部分型号支持APP控制或语音联动，可按需选择。
+2026-06-03 22:01:56,479-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 22:01:56,480-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 如何选一个4居室的扫地机器人
+2026-06-03 22:01:58,204-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:01:58,204-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '4居室扫地机器人选购指南'}
+2026-06-03 22:02:00,188-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:02:00,193-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-03 22:02:00,193-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 参考资料中未提供关于4居室扫地机器人选购指南的具体信息。
+2026-06-03 22:02:01,821-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:02:01,821-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '大户型扫地机器人选购建议'}
+2026-06-03 22:02:05,616-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:02:05,632-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有5条消息
+2026-06-03 22:02:05,632-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 大户型扫地机器人选购建议：优先选择续航时间长、尘盒容量大、支持自动回充和分区清扫功能的机型；建议具备激光或视觉导航系统以提升覆盖效率；考虑支持APP智能控制和多楼层地图记忆功能，便于管理大面积或复式户型。
+2026-06-03 22:02:51,488-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 22:02:51,489-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 如何选一个4居室的扫地机器人
+2026-06-03 22:02:53,000-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:02:53,000-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '4居室扫地机器人选购指南'}
+2026-06-03 22:02:54,576-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:02:57,297-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-03 22:02:57,297-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 参考资料中未提供关于4居室扫地机器人选购的具体信息。
+2026-06-03 22:02:58,943-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:02:58,943-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '大户型扫地机器人选购建议'}
+2026-06-03 22:03:01,699-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:03:08,054-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有5条消息
+2026-06-03 22:03:08,054-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 大户型扫地机器人应优先考虑续航能力强、尘盒容量大、支持自动回充和分区清扫功能的产品，以确保覆盖面积广、清洁效率高且维护便捷。
+2026-06-03 22:04:53,760-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 22:04:53,761-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 怎么选用一个适合小居室的好的扫地机器人
+2026-06-03 22:04:55,343-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:04:55,343-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '小居室扫地机器人选购指南'}
+2026-06-03 22:04:58,995-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:05:12,516-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-03 22:05:12,518-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 小居室选购扫地机器人应优先考虑体积小巧、转弯半径小的机型，便于在狭窄空间灵活移动；选择具备智能导航和避障功能的产品，提升清洁效率；电池续航需满足单次覆盖全屋清洁；尘盒容量适中即可，避免占用过多空间；噪音控制较好，适合小空间使用；支持APP或语音控制可提升操作便捷性。
+2026-06-03 22:06:17,808-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-03 22:06:17,809-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 推荐下方便清洁和售后的扫地机器人并生成报告
+2026-06-03 22:06:26,003-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-03 22:06:26,003-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '扫地机器人 清洁便利性 售后服务 选购建议'}
+2026-06-03 22:06:28,665-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-03 22:06:39,667-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-03 22:06:39,668-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 扫地机器人在清洁便利性方面表现良好，可自动完成地面清扫，节省人力；售后服务方面，部分品牌提供上门维修、配件更换及质保服务；选购建议包括关注吸力大小、续航时间、智能避障能力、是否支持APP控制以及品牌售后网点覆盖情况。
+2026-06-03 22:06:47,128-agent-INFO-middleware.py:20-[monitor_tool]执行工具get_user_id
+2026-06-03 22:06:47,129-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-03 22:06:47,129-agent-INFO-middleware.py:24-[monitor_tool]工具get_user_id调用成功
+2026-06-03 22:06:47,635-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有5条消息
+2026-06-03 22:06:47,637-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 1003
+2026-06-03 22:06:48,863-agent-INFO-middleware.py:20-[monitor_tool]执行工具get_current_month
+2026-06-03 22:06:48,863-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-03 22:06:48,863-agent-INFO-middleware.py:24-[monitor_tool]工具get_current_month调用成功
+2026-06-03 22:06:49,671-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有7条消息
+2026-06-03 22:06:49,672-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 2025-08
+2026-06-03 22:06:57,404-agent-INFO-middleware.py:20-[monitor_tool]执行工具fill_context_for_report
+2026-06-03 22:06:57,404-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-03 22:06:57,404-agent-INFO-middleware.py:24-[monitor_tool]工具fill_context_for_report调用成功
+2026-06-03 22:07:00,334-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有9条消息
+2026-06-03 22:07:00,336-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | fill_context_for_report函数已调用
+2026-06-03 22:07:03,907-agent-INFO-middleware.py:20-[monitor_tool]执行工具fetch_external_data
+2026-06-03 22:07:03,907-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'user_id': '1003', 'month': '2025-08'}
+2026-06-03 22:07:03,911-agent-INFO-middleware.py:24-[monitor_tool]工具fetch_external_data调用成功
+2026-06-03 22:07:15,126-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有11条消息
+2026-06-03 22:07:15,127-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | {"特征": "90㎡ | 1狗 | 短毛地毯", "效率": "毛发清理:90%\\n地毯增压使用:13次/月", "耗材": "胶刷更换:已更换\\n尘盒容量:每日清理2次", "对比": "毛发处理效率前22%"}

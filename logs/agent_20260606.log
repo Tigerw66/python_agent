@@ -1,0 +1,29 @@
+2026-06-06 09:59:51,590-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-06 09:59:51,590-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | hello
+2026-06-06 10:00:32,644-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-06 10:00:32,644-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 如何选购一台省心省力的智能机器人 给我生成报告给我
+2026-06-06 10:00:42,194-agent-INFO-middleware.py:20-[monitor_tool]执行工具get_user_id
+2026-06-06 10:00:42,194-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-06 10:00:42,194-agent-INFO-middleware.py:24-[monitor_tool]工具get_user_id调用成功
+2026-06-06 10:00:42,701-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-06 10:00:42,702-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 1004
+2026-06-06 10:00:47,230-agent-INFO-middleware.py:20-[monitor_tool]执行工具get_current_month
+2026-06-06 10:00:47,230-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-06 10:00:47,233-agent-INFO-middleware.py:24-[monitor_tool]工具get_current_month调用成功
+2026-06-06 10:00:48,044-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有5条消息
+2026-06-06 10:00:48,046-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 2025-11
+2026-06-06 10:00:53,064-agent-INFO-middleware.py:20-[monitor_tool]执行工具fill_context_for_report
+2026-06-06 10:00:53,067-agent-INFO-middleware.py:21-[monitor_tool]传入参数{}
+2026-06-06 10:00:53,067-agent-INFO-middleware.py:24-[monitor_tool]工具fill_context_for_report调用成功
+2026-06-06 10:00:56,011-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有7条消息
+2026-06-06 10:00:56,011-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | fill_context_for_report函数已调用
+2026-06-06 10:01:00,343-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-06 10:01:00,346-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '智能扫地机器人选购指南 省心省力'}
+2026-06-06 10:01:06,194-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-06 10:01:24,664-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有9条消息
+2026-06-06 10:01:24,664-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 选购智能扫地机器人应关注以下要点：一是导航系统，优选激光或视觉导航，定位精准、路径规划合理；二是吸力与清洁能力，吸力越大清洁效果越好，同时需配备高效滤网；三是续航与自动回充功能，确保大户型也能完成全屋清扫；四是智能避障能力，减少卡困和碰撞；五是支持APP控制、语音联动等智能操作，提升使用便捷性；六是考虑是否带自动集尘、自动洗拖布等省心功能，进一步减少人工干预。
+2026-06-06 10:01:28,564-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-06 10:01:28,567-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '扫地机器人日常维护保养建议'}
+2026-06-06 10:01:30,878-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-06 10:01:37,472-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有11条消息
+2026-06-06 10:01:37,474-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒，擦拭传感器和充电触点，检查并清理滤网，避免在潮湿或有水区域使用，长时间不用时应断电存放。

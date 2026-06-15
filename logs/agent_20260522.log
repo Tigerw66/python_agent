@@ -1,0 +1,222 @@
+2026-05-22 22:17:45,279-agent-ERROR-file_handler.py:40-[listdir_with_allowed_type]data不是文件夹
+2026-05-22 22:17:45,279-agent-ERROR-file_handler.py:12-[md5计算]文件txt不存在
+2026-05-22 22:17:45,280-agent-ERROR-vector_store.py:84-[加载知识库]txt内容失败：Error loading txt
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return text_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 54, in text_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-05-22 22:17:45,282-agent-ERROR-file_handler.py:12-[md5计算]文件pdf不存在
+2026-05-22 22:17:45,282-agent-ERROR-vector_store.py:84-[加载知识库]pdf内容失败：name 'PyPDFloader' is not defined
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFloader(filepath, password).load()
+           ^^^^^^^^^^^
+NameError: name 'PyPDFloader' is not defined. Did you mean: 'PyPDFLoader'?
+2026-05-22 22:18:28,467-agent-ERROR-file_handler.py:40-[listdir_with_allowed_type]data不是文件夹
+2026-05-22 22:18:28,467-agent-ERROR-file_handler.py:12-[md5计算]文件txt不存在
+2026-05-22 22:18:28,468-agent-ERROR-vector_store.py:84-[加载知识库]txt内容失败：Error loading txt
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return text_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 54, in text_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-05-22 22:18:28,469-agent-ERROR-file_handler.py:12-[md5计算]文件pdf不存在
+2026-05-22 22:18:28,470-agent-ERROR-vector_store.py:84-[加载知识库]pdf内容失败：File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-05-22 22:21:45,314-agent-ERROR-file_handler.py:40-[listdir_with_allowed_type]data不是文件夹
+2026-05-22 22:21:45,314-agent-ERROR-file_handler.py:12-[md5计算]文件txt不存在
+2026-05-22 22:21:45,315-agent-ERROR-vector_store.py:84-[加载知识库]txt内容失败：Error loading txt
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return text_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 54, in text_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-05-22 22:21:45,316-agent-ERROR-file_handler.py:12-[md5计算]文件pdf不存在
+2026-05-22 22:21:45,317-agent-ERROR-vector_store.py:84-[加载知识库]pdf内容失败：File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-05-22 22:25:53,151-agent-ERROR-file_handler.py:40-[listdir_with_allowed_type]data不是文件夹
+2026-05-22 22:26:34,514-agent-ERROR-file_handler.py:40-[listdir_with_allowed_type]data不是文件夹
+2026-05-22 22:26:34,514-agent-ERROR-file_handler.py:12-[md5计算]文件txt不存在
+2026-05-22 22:26:34,515-agent-ERROR-vector_store.py:84-[加载知识库]txt内容失败：Error loading txt
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 42, in lazy_load
+    with open(self.file_path, encoding=self.encoding) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'txt'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return text_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 54, in text_loader
+    return TextLoader(filepath, encoding="utf-8").load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 58, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading txt
+2026-05-22 22:26:34,516-agent-ERROR-file_handler.py:12-[md5计算]文件pdf不存在
+2026-05-22 22:26:34,516-agent-ERROR-vector_store.py:84-[加载知识库]pdf内容失败：File path pdf is not a valid file or url
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 281, in __init__
+    super().__init__(file_path, headers=headers)
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 140, in __init__
+    raise ValueError("File path %s is not a valid file or url" % self.file_path)
+ValueError: File path pdf is not a valid file or url
+2026-05-22 22:29:30,279-agent-ERROR-vector_store.py:84-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问.pdf内容失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 66, in load_document
+    documents = get_file_documents(path)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\rag\vector_store.py", line 52, in get_file_documents
+    return pdf_loader(read_path)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\utils\file_handler.py", line 50, in pdf_loader
+    return PyPDFLoader(filepath, password).load()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-05-22 22:29:34,011-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问2.txt内容成功
+2026-05-22 22:29:38,294-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫拖一体机器人100问.txt内容成功
+2026-05-22 22:29:47,318-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\故障排除.txt内容成功
+2026-05-22 22:29:52,914-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\维护保养.txt内容成功
+2026-05-22 22:29:57,043-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\选购指南.txt内容成功
+2026-05-22 22:32:58,702-agent-INFO-vector_store.py:81-[加载知识库]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问.pdf内容成功
+2026-05-22 22:32:58,703-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问2.txt的内容已经存在知识库内，跳过
+2026-05-22 22:32:58,704-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫拖一体机器人100问.txt的内容已经存在知识库内，跳过
+2026-05-22 22:32:58,704-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\故障排除.txt的内容已经存在知识库内，跳过
+2026-05-22 22:32:58,705-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\维护保养.txt的内容已经存在知识库内，跳过
+2026-05-22 22:32:58,706-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\选购指南.txt的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,988-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问.pdf的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,988-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问2.txt的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,989-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫拖一体机器人100问.txt的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,989-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\故障排除.txt的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,990-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\维护保养.txt的内容已经存在知识库内，跳过
+2026-05-22 22:34:31,991-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\选购指南.txt的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,143-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问.pdf的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,144-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫地机器人100问2.txt的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,144-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\扫拖一体机器人100问.txt的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,145-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\故障排除.txt的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,146-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\维护保养.txt的内容已经存在知识库内，跳过
+2026-05-22 22:37:04,146-agent-INFO-vector_store.py:62-[加载知识库内容]D:\person\develope\pycharm\PyCharm-projects\智能体开发Agent项目\data\选购指南.txt的内容已经存在知识库内，跳过

@@ -1,0 +1,4 @@
+2026-06-12 15:43:07,855-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-12 15:43:07,857-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | nihaoya
+2026-06-12 15:43:46,358-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-12 15:43:46,360-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 体重165，身高166，应该买什么样规格的裤子穿
