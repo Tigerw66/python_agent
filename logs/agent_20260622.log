@@ -1,0 +1,15 @@
+2026-06-22 15:45:58,158-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-22 15:45:58,159-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 你好
+2026-06-22 15:46:41,710-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-22 15:46:41,710-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 我家不养宠物，面积90平方，扫地机器人怎么选择
+2026-06-22 15:46:43,830-agent-INFO-middleware.py:20-[monitor_tool]执行工具rag_summarize
+2026-06-22 15:46:43,831-agent-INFO-middleware.py:21-[monitor_tool]传入参数{'query': '不养宠物 90平方 扫地机器人选购指南'}
+2026-06-22 15:46:49,010-agent-INFO-middleware.py:24-[monitor_tool]工具rag_summarize调用成功
+2026-06-22 15:47:09,409-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有3条消息
+2026-06-22 15:47:09,410-agent-DEBUG-middleware.py:39-[log_before_model]ToolMessage | 针对90平方米、不养宠物的家庭，选购扫地机器人应关注以下要点：优先选择具备激光导航或视觉导航的机型，以确保建图精准和覆盖全面；电池续航需满足至少120分钟，以应对90平方米的清洁面积；吸力建议在2000Pa以上，可有效清除灰尘和细小颗粒；支持智能分区、虚拟墙和定时清扫功能，便于灵活管理清洁区域；尘盒容量宜在0.6L以上，减少清理频次；若预算允许，可考虑带自动集尘或拖扫一体功能的型号，提升使用便利性。
+2026-06-22 15:48:20,503-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-22 15:48:20,504-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 你的建议不错，谢谢
+2026-06-22 15:48:35,489-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-22 15:48:35,490-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 88
+2026-06-22 15:48:47,744-agent-INFO-middleware.py:38-[log_before_model]即将调用模型了，带有1条消息
+2026-06-22 15:48:47,745-agent-DEBUG-middleware.py:39-[log_before_model]HumanMessage | 再见
